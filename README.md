@@ -22,7 +22,7 @@ Cross-validated F1 is the mean over 5 folds of the training data. The linear SVM
 
 A Streamlit app lets you paste a message and see the verdict, the model's score, and the words that pushed the decision toward spam or genuine.
 
-Live demo: _[link to be added after deployment](https://scam-sms-classifier.streamlit.app/)_
+Live demo: _[scam-sms-classifier.streamlit.app](https://scam-sms-classifier.streamlit.app/)_
 
 To run it locally:
 
